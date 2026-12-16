@@ -8,7 +8,7 @@
 
 ## Hi, I'm Jeff 👋
 
-I'm an electronics engineer who can't leave a problem alone. I've spent my career at the place where hardware, firmware and people meet: controls for heat pumps and boilers, connected IoT products, and the customers who rely on them. Along the way I've earned **three patents**, won **two innovation awards** for driving an innovation culture, and shipped a boiler-troubleshooting iPhone app to the App Store.
+I'm an electronics engineer who can't leave a problem alone. I've spent my career at the place where hardware, firmware and people meet: controls for heat pumps and boilers, connected IoT products, and the customers who rely on them. Along the way I've earned **three patents**, won **two innovation awards** for driving an innovation culture.
 
 Today I'm building **[iStep](https://istep.dev)**, where I take that same habit of noticing what slows people down and turn it into something that just works. I learn what each idea needs as I go, I start before it feels ready, and I keep going until it's in someone's hands.
 
